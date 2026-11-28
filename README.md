@@ -41,7 +41,9 @@ The workflow tests every pull request. A push to `main` also publishes these ima
 - `ghcr.io/YOUR_GITHUB_USERNAME/production-pipeline-demo:latest`
 - `ghcr.io/YOUR_GITHUB_USERNAME/production-pipeline-demo:sha-FULL_COMMIT_SHA`
 
-The workflow deploys the immutable commit tag rather than `latest`.
+The workflow publishes both `linux/amd64` and `linux/arm64` variants, then deploys
+the immutable commit tag rather than `latest`. This supports ARM-based Oracle
+Ampere instances as well as ordinary x86 servers.
 
 ## 3. Prepare the Oracle VPS
 
