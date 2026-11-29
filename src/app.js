@@ -24,7 +24,7 @@ function createApp() {
   <body>
     <main>
       <h1>Your production pipeline works.</h1>
-      <p>This page was delivered by Express, packaged with Docker, and deployed from GitHub Actions.</p>
+      <p>we are live!</p>
       <p>Health endpoint: <code>/health</code></p>
     </main>
   </body>
